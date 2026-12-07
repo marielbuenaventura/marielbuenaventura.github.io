@@ -132,7 +132,8 @@ footer a{text-decoration:none;color:var(--muted)}footer a:hover{color:var(--ocea
 .press .feature{margin-top:24px}
 .press .quote{font-size:18px;margin:18px 0 6px}
 .press-links{display:flex;gap:12px;flex-wrap:wrap;margin-top:22px}
-.press .feature-photos img{aspect-ratio:4/3;object-position:50% 30%}
+.press .feature-photos img{aspect-ratio:1;border-radius:10px}
+.press .credit{font-size:12.5px;color:var(--muted);margin-top:8px;text-align:right}
 @media (max-width:900px){.feature{grid-template-columns:1fr}}
 .sub{font-size:22px;margin:56px 0 18px}
 .trip.wide{flex-direction:row}.trip.wide img{width:46%;height:auto;aspect-ratio:auto;align-self:center;margin-left:18px;border-radius:10px}
@@ -192,7 +193,8 @@ footer a{text-decoration:none;color:var(--muted)}footer a:hover{color:var(--ocea
       </div>
     </div>
     <div class="feature-photos">
-      <img class="solo" src="travel/press-global-filipino-magazine.jpg" alt="Mariel Buenaventura, founder of Islas Tech" loading="lazy">
+      <a class="solo" style="grid-column:1/-1" href="https://theglobalfilipinomagazine.com/filipino-canadian-startup-brings-free-ai-pricing-tools-for-food-businesses-to-dubai/" target="_blank" rel="noopener"><img src="travel/press-global-filipino-magazine.jpg" alt="The Global Filipino Magazine feature: Filipino-Canadian startup brings free AI pricing tools for food businesses to Dubai" loading="lazy"></a>
+      <p class="credit" style="grid-column:1/-1">Image: The Global Filipino Magazine</p>
     </div>
   </div>
 </div></section>
